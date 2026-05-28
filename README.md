@@ -60,22 +60,8 @@ open up you local host and port
 ### dagshub
 [dagshub](https://dagshub.com/)
 
-<!-- MLFLOW_TRACKING_URI=https://dagshub.com/entbappy/Kidney-Disease-Classification-MLflow-DVC.mlflow \
-MLFLOW_TRACKING_USERNAME=entbappy \
-MLFLOW_TRACKING_PASSWORD=6824692c47a369aa6f9eac5b10041d5c8edbcef0 \ -->
 python script.py
 
-<!-- Run this to export as env variables:
-
-```bash
-
-export MLFLOW_TRACKING_URI=https://dagshub.com/entbappy/Kidney-Disease-Classification-MLflow-DVC.mlflow
-
-export MLFLOW_TRACKING_USERNAME=entbappy 
-
-export MLFLOW_TRACKING_PASSWORD=6824692c47a369aa6f9eac5b10041d5c8edbcef0
-
-``` -->
 
 
 ### DVC cmd
@@ -135,7 +121,7 @@ DVC
 
 	
 ## 3. Create ECR repo to store/save docker image
-    <!-- - Save the URI: 566373416292.dkr.ecr.us-east-1.amazonaws.com/chicken -->
+ 
 
 	
 ## 4. Create EC2 machine (Ubuntu) 
@@ -170,8 +156,6 @@ DVC
     AWS_SECRET_ACCESS_KEY=
 
     AWS_REGION = us-east-1
-
-    <!-- AWS_ECR_LOGIN_URI = demo>>  566373416292.dkr.ecr.ap-south-1.amazonaws.com -->
 
     ECR_REPOSITORY_NAME = simple-app
 
